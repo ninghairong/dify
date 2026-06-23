@@ -97,7 +97,7 @@ describe('NodeActionsDropdown', () => {
       isSingleton: false,
       isUndeletable: false,
       description: 'Node description',
-      author: 'Dify',
+      author: 'GTAgent',
       helpLinkUri: 'https://docs.example.com/node',
     } as ReturnType<typeof useNodeMetaData>)
     mockUseNodesInteractions.mockReturnValue({

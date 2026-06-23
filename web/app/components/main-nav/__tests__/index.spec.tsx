@@ -423,7 +423,7 @@ describe('MainNav', () => {
 
     renderMainNav()
 
-    const logoLink = screen.getByLabelText('Dify')
+    const logoLink = screen.getByLabelText('GTAgent')
     expect(logoLink).not.toHaveClass('px-2')
     expect(logoLink.parentElement).toHaveClass('pt-3', 'pr-2', 'pb-2', 'pl-4')
 
@@ -589,7 +589,7 @@ describe('MainNav', () => {
     renderMainNav()
 
     expect(screen.getByRole('complementary')).toHaveClass('w-16')
-    expect(screen.queryByLabelText('Dify')).not.toBeInTheDocument()
+    expect(screen.queryByLabelText('GTAgent')).not.toBeInTheDocument()
     expect(screen.queryByRole('button', { name: 'common.mainNav.workspace.openMenu' })).not.toBeInTheDocument()
     expect(screen.queryByRole('link', { name: /common.mainNav.home/ })).not.toBeInTheDocument()
     expect(screen.queryByRole('link', { name: /common.menus.apps/ })).not.toBeInTheDocument()
@@ -907,7 +907,7 @@ describe('MainNav', () => {
     expect(screen.getByTestId('goto-anything-open')).toHaveTextContent('true')
   })
 
-  it('shows Learn Dify switch in help menu and restores it from localStorage', async () => {
+  it('shows Learn GTAgent switch in help menu and restores it from localStorage', async () => {
     localStorage.setItem(LEARN_DIFY_HIDDEN_STORAGE_KEY, 'true')
 
     renderMainNav()

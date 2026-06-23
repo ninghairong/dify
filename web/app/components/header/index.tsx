@@ -50,7 +50,7 @@ export function Header() {
   const canAccessExplorePage = hasPermission(workspacePermissionKeys, 'app_library.access')
   const canAccessToolsPage = hasPermission(workspacePermissionKeys, ['tool.manage', 'mcp.manage'])
 
-  const logoLabel = isBrandingEnabled && systemFeatures.branding.application_title ? systemFeatures.branding.application_title : 'Dify'
+  const logoLabel = isBrandingEnabled && systemFeatures.branding.application_title ? systemFeatures.branding.application_title : 'GTAgent'
   const renderLogo = () => (
     <Link
       href="/apps"

@@ -24,7 +24,7 @@ vi.mock('@/app/components/plugins/card/base/corner-mark', () => ({
 const createCollection = (overrides: Partial<Collection> = {}): Collection => ({
   id: 'builtin-provider',
   name: 'builtin-provider',
-  author: 'Dify',
+  author: 'GTAgent',
   description: { en_US: 'Builtin provider description', zh_Hans: 'Builtin provider description' },
   icon: '',
   label: { en_US: 'Builtin Provider', zh_Hans: 'Builtin Provider' },

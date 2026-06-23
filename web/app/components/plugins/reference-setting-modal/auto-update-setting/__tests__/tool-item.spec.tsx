@@ -26,7 +26,7 @@ const payload = {
       en_US: 'Plugin One',
       zh_Hans: 'Plugin One',
     },
-    author: 'Dify',
+    author: 'GTAgent',
   },
 } as PluginDetail
 
@@ -35,7 +35,7 @@ describe('ToolItem', () => {
     render(<ToolItem payload={payload} isChecked onCheckChange={vi.fn()} />)
 
     expect(screen.getByText('Plugin One')).toBeInTheDocument()
-    expect(screen.getByText('Dify')).toBeInTheDocument()
+    expect(screen.getByText('GTAgent')).toBeInTheDocument()
     expect(screen.getByText('https://marketplace.example.com/plugins/dify/plugin-1/icon')).toBeInTheDocument()
     expect(screen.getByRole('checkbox', { name: 'Plugin One' })).toHaveAttribute('aria-checked', 'true')
   })

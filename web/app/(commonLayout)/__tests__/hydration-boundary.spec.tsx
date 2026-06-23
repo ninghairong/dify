@@ -71,7 +71,7 @@ describe('CommonLayoutHydrationBoundary', () => {
     mocks.profileQueryFn.mockResolvedValue({
       profile: {
         id: 'account-id',
-        name: 'Dify User',
+        name: 'GTAgent User',
         email: 'user@example.com',
         avatar: '',
         avatar_url: null,

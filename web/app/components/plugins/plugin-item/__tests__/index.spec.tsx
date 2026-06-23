@@ -54,12 +54,12 @@ vi.mock('@/app/components/plugins/install-plugin/hooks/use-refresh-plugin-list',
   default: () => ({ refreshPluginList: mockRefreshPluginList }),
 }))
 
-const mockLangGeniusVersionInfo = vi.fn(() => ({
+const mockGTTechVersionInfo = vi.fn(() => ({
   current_version: '1.0.0',
 }))
 vi.mock('@/context/app-context', () => ({
   useAppContext: () => ({
-    langGeniusVersionInfo: mockLangGeniusVersionInfo(),
+    langGeniusVersionInfo: mockGTTechVersionInfo(),
   }),
 }))
 
@@ -162,7 +162,7 @@ describe('PluginItem', () => {
     mockTheme.mockReturnValue('light')
     mockCurrentPluginID.mockReturnValue(undefined)
     mockEnableMarketplace.mockReturnValue(true)
-    mockLangGeniusVersionInfo.mockReturnValue({ current_version: '1.0.0' })
+    mockGTTechVersionInfo.mockReturnValue({ current_version: '1.0.0' })
     mockGetValueFromI18nObject.mockImplementation((obj: Record<string, string>) => obj?.en_US || '')
   })
 
@@ -357,9 +357,9 @@ describe('PluginItem', () => {
   })
 
   describe('Version Compatibility', () => {
-    it('should show warning icon when Dify version is not compatible', () => {
+    it('should show warning icon when GTAgent version is not compatible', () => {
       // Arrange
-      mockLangGeniusVersionInfo.mockReturnValue({ current_version: '0.3.0' })
+      mockGTTechVersionInfo.mockReturnValue({ current_version: '0.3.0' })
       const plugin = createPluginDetail({
         declaration: createPluginDeclaration({
           meta: { version: '1.0.0', minimum_dify_version: '0.5.0' },
@@ -374,9 +374,9 @@ describe('PluginItem', () => {
       expect(warningIcon).toBeInTheDocument()
     })
 
-    it('should not show warning when Dify version is compatible', () => {
+    it('should not show warning when GTAgent version is compatible', () => {
       // Arrange
-      mockLangGeniusVersionInfo.mockReturnValue({ current_version: '1.0.0' })
+      mockGTTechVersionInfo.mockReturnValue({ current_version: '1.0.0' })
       const plugin = createPluginDetail({
         declaration: createPluginDeclaration({
           meta: { version: '1.0.0', minimum_dify_version: '0.5.0' },
@@ -393,7 +393,7 @@ describe('PluginItem', () => {
 
     it('should handle missing current_version gracefully', () => {
       // Arrange
-      mockLangGeniusVersionInfo.mockReturnValue({ current_version: '' })
+      mockGTTechVersionInfo.mockReturnValue({ current_version: '' })
       const plugin = createPluginDetail()
 
       // Act

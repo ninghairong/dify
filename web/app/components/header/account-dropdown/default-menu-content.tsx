@@ -167,23 +167,6 @@ export function DefaultMenuContent({
           </AccountMenuSection>
           <DropdownMenuSeparator className="my-0! bg-divider-subtle" />
           <AccountMenuSection>
-            <AccountMenuExternalItem
-              href="https://roadmap.dify.ai"
-              iconClassName="i-ri-map-2-line"
-              label={t('userProfile.roadmap', { ns: 'common' })}
-              trailing={<ExternalLinkIndicator />}
-            />
-            <AccountMenuExternalItem
-              href="https://github.com/langgenius/dify"
-              iconClassName="i-ri-github-line"
-              label={t('userProfile.github', { ns: 'common' })}
-              trailing={(
-                <div className="flex items-center gap-0.5 rounded-[5px] border border-divider-deep bg-components-badge-bg-dimm px-[5px] py-[3px]">
-                  <span aria-hidden className="i-ri-star-line size-3 shrink-0 text-text-tertiary" />
-                  <GithubStar className="system-2xs-medium-uppercase text-text-tertiary" />
-                </div>
-              )}
-            />
             {env.NEXT_PUBLIC_SITE_ABOUT !== 'hide' && (
               <AccountMenuActionItem
                 iconClassName="i-ri-information-2-line"

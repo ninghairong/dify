@@ -12,7 +12,7 @@ import { HooksStoreContext } from '@/app/components/workflow/hooks-store/provide
 import { createHooksStore } from '@/app/components/workflow/hooks-store/store'
 import { CodeLanguage } from '@/app/components/workflow/nodes/code/types'
 import { BlockEnum, InputVarType, VarType } from '@/app/components/workflow/types'
-import { AppContext, initialLangGeniusVersionInfo, initialWorkspaceInfo, userProfilePlaceholder } from '@/context/app-context'
+import { AppContext, initialGTTechVersionInfo, initialWorkspaceInfo, userProfilePlaceholder } from '@/context/app-context'
 import EmailSenderModal from '../test-email-sender'
 
 vi.mock('@langgenius/dify-ui/toast', () => ({
@@ -63,7 +63,7 @@ const renderWithProviders = (ui: ReactNode) => {
           isCurrentWorkspaceDatasetOperator: true,
           mutateUserProfile: vi.fn(),
           mutateCurrentWorkspace: vi.fn(),
-          langGeniusVersionInfo: initialLangGeniusVersionInfo,
+          langGeniusVersionInfo: initialGTTechVersionInfo,
           useSelector: selector => selector({
             userProfile: {
               ...userProfilePlaceholder,
@@ -82,7 +82,7 @@ const renderWithProviders = (ui: ReactNode) => {
             isCurrentWorkspaceDatasetOperator: true,
             mutateUserProfile: vi.fn(),
             mutateCurrentWorkspace: vi.fn(),
-            langGeniusVersionInfo: initialLangGeniusVersionInfo,
+            langGeniusVersionInfo: initialGTTechVersionInfo,
             useSelector: vi.fn(),
             isLoadingCurrentWorkspace: false,
             isValidatingCurrentWorkspace: false,

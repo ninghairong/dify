@@ -28,7 +28,7 @@ export function ExploreAppListHeader({
           {t('apps.title', { ns: 'explore' })}
         </div>
         <a
-          href="https://marketplace.dify.ai/templates"
+          href="#"
           target="_blank"
           rel="noopener noreferrer"
           className="flex shrink-0 items-center gap-1 system-xs-medium text-text-tertiary hover:text-text-secondary"

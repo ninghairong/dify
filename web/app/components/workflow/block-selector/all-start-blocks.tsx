@@ -240,7 +240,7 @@ const AllStartBlocks = ({
                 {t('nodes.startPlaceholder.noTriggersFound', { ns: 'workflow' })}
               </div>
               <Link
-                href="https://github.com/langgenius/dify-plugins/issues/new?template=plugin_request.yaml"
+                href="#"
                 target="_blank"
               >
                 <Button

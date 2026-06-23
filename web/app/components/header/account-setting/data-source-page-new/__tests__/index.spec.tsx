@@ -90,14 +90,14 @@ vi.mock('@/app/components/header/account-setting/update-setting-dialog', () => (
 describe('DataSourcePage Component', () => {
   const mockProviders: DataSourceAuth[] = [
     {
-      author: 'Dify',
+      author: 'GTAgent',
       provider: 'dify',
       plugin_id: 'plugin-1',
       plugin_unique_identifier: 'unique-1',
       icon: 'icon-1',
-      name: 'Dify Source',
-      label: { en_US: 'Dify Source', zh_Hans: 'zh_hans_dify_source' },
-      description: { en_US: 'Dify Description', zh_Hans: 'zh_hans_dify_description' },
+      name: 'GTAgent Source',
+      label: { en_US: 'GTAgent Source', zh_Hans: 'zh_hans_dify_source' },
+      description: { en_US: 'GTAgent Description', zh_Hans: 'zh_hans_dify_description' },
       credentials_list: [],
     },
     {
@@ -116,18 +116,18 @@ describe('DataSourcePage Component', () => {
     id: 'installation-id-1',
     created_at: '',
     updated_at: '',
-    name: 'Dify Source',
+    name: 'GTAgent Source',
     plugin_id: 'plugin-1',
     plugin_unique_identifier: 'unique-1',
     declaration: {
       plugin_unique_identifier: 'unique-1',
       version: '1.0.0',
-      author: 'Dify',
+      author: 'GTAgent',
       icon: 'icon-1',
-      name: 'Dify Source',
+      name: 'GTAgent Source',
       category: 'datasource',
-      label: { en_US: 'Dify Source', zh_Hans: 'zh_hans_dify_source' },
-      description: { en_US: 'Dify Description', zh_Hans: 'zh_hans_dify_description' },
+      label: { en_US: 'GTAgent Source', zh_Hans: 'zh_hans_dify_source' },
+      description: { en_US: 'GTAgent Description', zh_Hans: 'zh_hans_dify_description' },
       created_at: '',
       resource: {},
       plugins: {},
@@ -139,11 +139,11 @@ describe('DataSourcePage Component', () => {
       trigger: undefined,
       datasource: {
         identity: {
-          author: 'Dify',
-          name: 'Dify Source',
-          description: { en_US: 'Dify Description', zh_Hans: 'zh_hans_dify_description' },
+          author: 'GTAgent',
+          name: 'GTAgent Source',
+          description: { en_US: 'GTAgent Description', zh_Hans: 'zh_hans_dify_description' },
           icon: 'icon-1',
-          label: { en_US: 'Dify Source', zh_Hans: 'zh_hans_dify_source' },
+          label: { en_US: 'GTAgent Source', zh_Hans: 'zh_hans_dify_source' },
           tags: [],
         },
         credentials_schema: [],
@@ -211,7 +211,7 @@ describe('DataSourcePage Component', () => {
       expect(screen.getByPlaceholderText('common.operation.search').closest('.sticky')).toHaveClass('top-0', 'z-10', '-mx-6', 'bg-components-panel-bg', 'px-6', 'pb-2')
       expect(screen.getByText('plugin.autoUpdate.autoUpdate')).toBeInTheDocument()
       expect(screen.getAllByText('plugin.autoUpdate.strategy.fixOnly.name')[0]).toBeInTheDocument()
-      expect(screen.queryByText('Dify Source')).not.toBeInTheDocument()
+      expect(screen.queryByText('GTAgent Source')).not.toBeInTheDocument()
       expect(screen.getByText('dataSourcePage.notSetUpTitle')).toBeInTheDocument()
       expect(screen.getByText('common.dataSourcePage.installFirst')).toBeInTheDocument()
       expect(screen.queryByText('common.modelProvider.installDataSource')).not.toBeInTheDocument()
@@ -250,7 +250,7 @@ describe('DataSourcePage Component', () => {
 
       // Assert
       expect(screen.getByPlaceholderText('common.operation.search')).toBeInTheDocument()
-      expect(screen.getByText('Dify Source')).toBeInTheDocument()
+      expect(screen.getByText('GTAgent Source')).toBeInTheDocument()
       expect(screen.getByText('Partner Source')).toBeInTheDocument()
     })
 
@@ -287,7 +287,7 @@ describe('DataSourcePage Component', () => {
       })
 
       // Assert
-      expect(screen.queryByText('Dify Source')).not.toBeInTheDocument()
+      expect(screen.queryByText('GTAgent Source')).not.toBeInTheDocument()
       expect(screen.getByText('Partner Source')).toBeInTheDocument()
       expect(useMarketplaceAllPlugins).toHaveBeenLastCalledWith(mockProviders, 'partner')
     })
@@ -337,7 +337,7 @@ describe('DataSourcePage Component', () => {
       })
 
       // Assert
-      expect(screen.queryByText('Dify Source')).not.toBeInTheDocument()
+      expect(screen.queryByText('GTAgent Source')).not.toBeInTheDocument()
       expect(screen.getByText('common.modelProvider.installDataSource')).toBeInTheDocument()
     })
 

@@ -75,7 +75,7 @@ describe('InfoModal', () => {
     it('should render copyright in the full rights reserved format when provided', async () => {
       const siteInfoWithCopyright: SiteInfo = {
         ...baseSiteInfo,
-        copyright: 'Dify AI',
+        copyright: 'GTAgent AI',
       }
 
       await renderModal(
@@ -87,7 +87,7 @@ describe('InfoModal', () => {
       )
 
       const currentYear = new Date().getFullYear().toString()
-      expect(screen.getByText(`Copyright © ${currentYear} Dify AI. All Rights Reserved.`)).toBeInTheDocument()
+      expect(screen.getByText(`Copyright © ${currentYear} GTAgent AI. All Rights Reserved.`)).toBeInTheDocument()
     })
 
     it('should render current year in copyright', async () => {

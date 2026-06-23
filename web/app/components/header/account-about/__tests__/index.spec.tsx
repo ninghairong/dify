@@ -1,4 +1,4 @@
-import type { LangGeniusVersionResponse } from '@/models/common'
+import type { GTTechVersionResponse } from '@/models/common'
 import { fireEvent, screen } from '@testing-library/react'
 import { renderWithSystemFeatures } from '@/__tests__/utils/mock-system-features'
 import AccountAbout from '../index'
@@ -13,7 +13,7 @@ vi.mock('@/config', async (importOriginal) => {
 })
 
 describe('AccountAbout', () => {
-  const mockVersionInfo: LangGeniusVersionResponse = {
+  const mockVersionInfo: GTTechVersionResponse = {
     current_version: '0.6.0',
     latest_version: '0.6.0',
     release_notes: 'https://github.com/langgenius/dify/releases/tag/0.6.0',

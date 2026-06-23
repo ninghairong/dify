@@ -27,7 +27,7 @@ export default function SignInLayout({ children }: PropsWithChildren) {
               {' '}
               {new Date().getFullYear()}
               {' '}
-              LangGenius, Inc. All rights reserved.
+              GTTech. All rights reserved.
             </div>
           )}
         </div>

@@ -176,7 +176,7 @@ const createPlugin = (pluginId: string, label: string, tags: string[] = [], cate
 const createBuiltinTool = (id: string, label: string, labels: string[] = []): Collection => ({
   id,
   name: id,
-  author: 'Dify',
+  author: 'GTAgent',
   description: { en_US: `${label} description`, zh_Hans: `${label} description` },
   icon: '',
   label: { en_US: label, zh_Hans: label },

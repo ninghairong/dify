@@ -91,7 +91,7 @@ describe('StartBlocks', () => {
       expect(screen.queryByText('workflow.blocks.originalStartNode')).not.toBeInTheDocument()
     })
 
-    it('should render built-in start block preview titles and Dify Team author', async () => {
+    it('should render built-in start block preview titles and GTAgent Team author', async () => {
       const user = userEvent.setup()
 
       render(

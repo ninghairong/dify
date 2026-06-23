@@ -30,13 +30,13 @@ const createApp = (overrides: Partial<App> = {}): App => ({
     icon: overrides.app?.icon ?? '😀',
     icon_background: overrides.app?.icon_background ?? '#fff',
     icon_url: overrides.app?.icon_url ?? '',
-    name: overrides.app?.name ?? 'Learn Dify App',
-    description: overrides.app?.description ?? 'Learn Dify description',
+    name: overrides.app?.name ?? 'Learn GTAgent App',
+    description: overrides.app?.description ?? 'Learn GTAgent description',
     use_icon_as_answer_icon: overrides.app?.use_icon_as_answer_icon ?? false,
   },
   can_trial: overrides.can_trial ?? true,
   app_id: overrides.app_id ?? 'learn-dify-app',
-  description: overrides.description ?? 'Learn Dify description',
+  description: overrides.description ?? 'Learn GTAgent description',
   copyright: overrides.copyright ?? '',
   privacy_policy: overrides.privacy_policy ?? null,
   custom_disclaimer: overrides.custom_disclaimer ?? null,
@@ -85,7 +85,7 @@ describe('LearnDifyItem', () => {
       />,
     )
 
-    fireEvent.click(screen.getByRole('button', { name: 'Learn Dify App' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Learn GTAgent App' }))
 
     expect(onCreate).toHaveBeenCalledWith(app)
     expect(mockTrackEvent).not.toHaveBeenCalled()
@@ -102,7 +102,7 @@ describe('LearnDifyItem', () => {
       />,
     )
 
-    expect(screen.queryByRole('button', { name: 'Learn Dify App' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Learn GTAgent App' })).not.toBeInTheDocument()
   })
 
   it('should open detail when card is clicked in cloud edition', () => {
@@ -117,7 +117,7 @@ describe('LearnDifyItem', () => {
       />,
     )
 
-    fireEvent.click(screen.getByRole('button', { name: 'Learn Dify App' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Learn GTAgent App' }))
 
     expect(onTry).toHaveBeenCalledWith({ appId: app.app_id, app })
     expect(mockTrackEvent).toHaveBeenCalledWith('preview_template', {
@@ -141,7 +141,7 @@ describe('LearnDifyItem', () => {
       />,
     )
 
-    fireEvent.keyDown(screen.getByRole('button', { name: 'Learn Dify App' }), { key: 'Enter' })
+    fireEvent.keyDown(screen.getByRole('button', { name: 'Learn GTAgent App' }), { key: 'Enter' })
 
     expect(onTry).toHaveBeenCalledWith({ appId: app.app_id, app })
   })

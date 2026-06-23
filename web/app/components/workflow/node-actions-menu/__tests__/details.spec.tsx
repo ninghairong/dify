@@ -120,7 +120,7 @@ describe('node actions menu details', () => {
       isSingleton: false,
       isUndeletable: false,
       description: 'Node description',
-      author: 'Dify',
+      author: 'GTAgent',
       helpLinkUri: 'https://docs.example.com/node',
     } as ReturnType<typeof useNodeMetaData>)
     mockUseNodesInteractions.mockReturnValue({
@@ -254,7 +254,7 @@ describe('node actions menu details', () => {
       isSingleton: true,
       isUndeletable: true,
       description: 'Undeletable node',
-      author: 'Dify',
+      author: 'GTAgent',
     } as ReturnType<typeof useNodeMetaData>)
 
     renderDropdownContent({ showHelpLink: false })
@@ -295,7 +295,7 @@ describe('node actions menu details', () => {
       isSingleton: true,
       isUndeletable: true,
       description: 'Read only node',
-      author: 'Dify',
+      author: 'GTAgent',
     } as ReturnType<typeof useNodeMetaData>)
 
     rerender(

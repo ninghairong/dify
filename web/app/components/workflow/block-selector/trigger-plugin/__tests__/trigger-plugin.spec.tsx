@@ -31,7 +31,7 @@ const mockUseAllTriggerPlugins = vi.mocked(useAllTriggerPlugins)
 
 const createEvent = (name: string, label: string): Event => ({
   name,
-  author: 'Dify',
+  author: 'GTAgent',
   label: {
     en_US: label,
     zh_Hans: label,

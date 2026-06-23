@@ -9,7 +9,7 @@ import { getImageUploadErrorMessage, imageUpload } from '@/app/components/base/i
 import { defaultPlan } from '@/app/components/billing/config'
 import { Plan } from '@/app/components/billing/type'
 import {
-  initialLangGeniusVersionInfo,
+  initialGTTechVersionInfo,
   initialWorkspaceInfo,
   useAppContext,
   userProfilePlaceholder,
@@ -109,7 +109,7 @@ const createAppContextValue = (overrides: Partial<AppContextValue> = {}): AppCon
     isCurrentWorkspaceDatasetOperator: false,
     workspacePermissionKeys: ['customization.manage'],
     mutateCurrentWorkspace: vi.fn(),
-    langGeniusVersionInfo: initialLangGeniusVersionInfo,
+    langGeniusVersionInfo: initialGTTechVersionInfo,
     useSelector: vi.fn() as unknown as AppContextValue['useSelector'],
     isLoadingCurrentWorkspace: false,
     isValidatingCurrentWorkspace: false,

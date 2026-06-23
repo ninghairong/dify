@@ -67,7 +67,7 @@ const createBlock = (
     sort,
     type,
     title,
-    author: 'Dify',
+    author: 'GTAgent',
     description: `${title} description`,
   },
   defaultValue: {},

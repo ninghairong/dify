@@ -81,20 +81,6 @@ const HelpMenu = ({
         >
           <>
             <DropdownMenuGroup className="p-1">
-              <DropdownMenuLinkItem href={docLink('/use-dify/getting-started/introduction')} target="_blank" rel="noopener noreferrer" className="mx-0 h-8 gap-1 px-3 py-1">
-                <MenuItemContent
-                  iconClassName="i-ri-book-open-line"
-                  label={t('mainNav.help.docs', { ns: 'common' })}
-                  trailing={<ExternalLinkIndicator />}
-                />
-              </DropdownMenuLinkItem>
-              <DropdownMenuLinkItem href="https://roadmap.dify.ai" target="_blank" rel="noopener noreferrer" className="mx-0 h-8 gap-1 px-3 py-1">
-                <MenuItemContent
-                  iconClassName="i-ri-map-2-line"
-                  label={t('userProfile.roadmap', { ns: 'common' })}
-                  trailing={<ExternalLinkIndicator />}
-                />
-              </DropdownMenuLinkItem>
               <DropdownMenuCheckboxItem
                 checked={!learnDifyHidden}
                 closeOnClick={false}
@@ -128,18 +114,6 @@ const HelpMenu = ({
             </DropdownMenuGroup>
             <DropdownMenuSeparator className="my-0!" />
             <DropdownMenuGroup className="p-1">
-              <DropdownMenuLinkItem href="https://github.com/langgenius/dify" target="_blank" rel="noopener noreferrer" className="mx-0 h-8 gap-1 px-3 py-1.5">
-                <MenuItemContent
-                  iconClassName="i-ri-github-line"
-                  label={t('userProfile.github', { ns: 'common' })}
-                  trailing={(
-                    <div className="flex items-center gap-0.5 rounded-[5px] border border-divider-deep bg-components-badge-bg-dimm px-[5px] py-[3px]">
-                      <span aria-hidden className="i-ri-star-line size-3 shrink-0 text-text-tertiary" />
-                      <GithubStar className="system-2xs-medium-uppercase text-text-tertiary" />
-                    </div>
-                  )}
-                />
-              </DropdownMenuLinkItem>
               {env.NEXT_PUBLIC_SITE_ABOUT !== 'hide' && (
                 <DropdownMenuItem
                   className="mx-0 h-8 gap-1 px-3 py-1.5"

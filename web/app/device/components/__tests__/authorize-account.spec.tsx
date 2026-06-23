@@ -24,7 +24,7 @@ const makeProps = () => ({
   accountEmail: 'gareth@example.com',
   accountName: 'Gareth Chen',
   accountAvatarUrl: null,
-  defaultWorkspace: 'Dify Enterprise',
+  defaultWorkspace: 'GTAgent Enterprise',
   onApproved: vi.fn(),
   onDenied: vi.fn(),
   onError: vi.fn(),
@@ -49,7 +49,7 @@ describe('AuthorizeAccount', () => {
 
   it('renders defaultWorkspace', () => {
     render(<AuthorizeAccount {...makeProps()} />)
-    expect(screen.getByText(/Dify Enterprise/)).toBeInTheDocument()
+    expect(screen.getByText(/GTAgent Enterprise/)).toBeInTheDocument()
   })
 
   it('calls deviceApproveAccount with userCode on Authorize click', async () => {

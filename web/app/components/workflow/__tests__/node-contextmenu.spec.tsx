@@ -43,7 +43,7 @@ describe('NodeContextmenu', () => {
     mockUseStore.mockImplementation((selector: (state: { contextMenuTarget?: { type: 'node', nodeId: string } }) => unknown) => selector({ contextMenuTarget }))
     mockUseNodeActionsMenuModel.mockImplementation((props: { id: string, data: Node['data'], onClose: () => void }) => ({
       about: {
-        author: 'Dify',
+        author: 'GTAgent',
         description: 'Node actions',
       },
       canChangeBlock: false,

@@ -54,7 +54,7 @@ describe('marketplace plugin selector components', () => {
     render(
       <Item
         payload={createPlugin({
-          org: 'LangGenius',
+          org: 'GTTech',
           latest_package_identifier: 'plugin-1@2.0.0',
           install_count: 1200,
           label: { en_US: 'Search Plugin', zh_Hans: 'Search Plugin' },
@@ -66,7 +66,7 @@ describe('marketplace plugin selector components', () => {
 
     expect(screen.getByText('Search Plugin')).toBeInTheDocument()
     expect(screen.getByText('Searches documents')).toBeInTheDocument()
-    expect(screen.getByText('LangGenius')).toBeInTheDocument()
+    expect(screen.getByText('GTTech')).toBeInTheDocument()
 
     await user.click(screen.getByText('plugin.installAction'))
 

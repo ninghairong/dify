@@ -50,7 +50,7 @@ function getOptions(docLink: (path: DocPathWithoutLang) => string): {
 }[] {
   return [
     {
-      href: 'https://github.com/langgenius/dify-plugins/issues/new?template=plugin_request.yaml',
+      href: '#',
       icon: <span className="i-ri-plug-line size-4 shrink-0 text-text-tertiary" />,
       labelKey: 'requestAPlugin',
     },

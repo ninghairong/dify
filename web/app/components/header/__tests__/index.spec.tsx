@@ -123,7 +123,7 @@ describe('Header', () => {
   it('should render header with main nav components', () => {
     renderHeader()
 
-    expect(screen.getByRole('link', { name: 'Dify' })).toHaveAttribute('href', '/apps')
+    expect(screen.getByRole('link', { name: 'GTAgent' })).toHaveAttribute('href', '/apps')
     expect(screen.queryByRole('heading', { level: 1 })).not.toBeInTheDocument()
     expect(screen.queryByRole('img', { name: /dify logo/i })).not.toBeInTheDocument()
     expect(screen.getByTestId('workplace-selector')).toBeInTheDocument()
@@ -170,7 +170,7 @@ describe('Header', () => {
     mockMedia = 'mobile'
     renderHeader()
 
-    expect(screen.getByRole('link', { name: 'Dify' })).toHaveAttribute('href', '/apps')
+    expect(screen.getByRole('link', { name: 'GTAgent' })).toHaveAttribute('href', '/apps')
     expect(screen.queryByTestId('env-nav')).not.toBeInTheDocument()
   })
 
@@ -186,7 +186,7 @@ describe('Header', () => {
     expect(screen.queryByRole('img', { name: /dify logo/i })).not.toBeInTheDocument()
   })
 
-  it('should show default Dify logo when branding is enabled but no workspace_logo', () => {
+  it('should show default GTAgent logo when branding is enabled but no workspace_logo', () => {
     mockBrandingEnabled = true
     mockBrandingTitle = 'Custom Title'
     mockBrandingLogo = null
@@ -197,14 +197,14 @@ describe('Header', () => {
     expect(screen.queryByRole('img', { name: /dify logo/i })).not.toBeInTheDocument()
   })
 
-  it('should use default Dify link label when branding enabled but no application_title', () => {
+  it('should use default GTAgent link label when branding enabled but no application_title', () => {
     mockBrandingEnabled = true
     mockBrandingTitle = null
     mockBrandingLogo = null
 
     renderHeader()
 
-    expect(screen.getByRole('link', { name: 'Dify' })).toHaveAttribute('href', '/apps')
+    expect(screen.getByRole('link', { name: 'GTAgent' })).toHaveAttribute('href', '/apps')
   })
 
   it('should show app and dataset nav without page-level permissions', () => {

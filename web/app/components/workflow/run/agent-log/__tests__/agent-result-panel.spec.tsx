@@ -4,7 +4,7 @@ import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import {
   AppContext,
-  initialLangGeniusVersionInfo,
+  initialGTTechVersionInfo,
   initialWorkspaceInfo,
   userProfilePlaceholder,
 } from '@/context/app-context'
@@ -35,7 +35,7 @@ const createAppContextValue = (): AppContextValue => {
     isCurrentWorkspaceEditor: false,
     isCurrentWorkspaceDatasetOperator: false,
     mutateCurrentWorkspace: vi.fn(),
-    langGeniusVersionInfo: initialLangGeniusVersionInfo,
+    langGeniusVersionInfo: initialGTTechVersionInfo,
     isLoadingCurrentWorkspace: false,
     isValidatingCurrentWorkspace: false,
     workspacePermissionKeys: [],

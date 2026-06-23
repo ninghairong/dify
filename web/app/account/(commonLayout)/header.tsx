@@ -17,7 +17,7 @@ const Header = () => {
   const goToHome = useCallback(() => {
     router.push('/')
   }, [router])
-  const logoLabel = systemFeatures.branding.enabled && systemFeatures.branding.application_title ? systemFeatures.branding.application_title : 'Dify'
+  const logoLabel = systemFeatures.branding.enabled && systemFeatures.branding.application_title ? systemFeatures.branding.application_title : 'GTAgent'
 
   return (
     <div className="flex flex-1 items-center justify-between px-4">

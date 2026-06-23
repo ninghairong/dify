@@ -223,7 +223,7 @@ vi.mock('../components/indexing-section', () => ({
       {!!currentDataset?.doc_form && (
         <>
           <div>form.chunkStructure.title</div>
-          <a href="https://docs.dify.ai/use-dify/knowledge/create-knowledge/chunking-and-cleaning-text">
+          <a href="#">
             form.chunkStructure.learnMore
           </a>
         </>
@@ -238,7 +238,7 @@ vi.mock('../components/indexing-section', () => ({
       {currentDataset?.provider !== 'external' && indexMethod && (
         <>
           <div>form.retrievalSetting.title</div>
-          <a href="https://docs.dify.ai/use-dify/knowledge/create-knowledge/setting-indexing-methods">
+          <a href="#">
             form.retrievalSetting.learnMore
           </a>
         </>
